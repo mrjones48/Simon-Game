@@ -71,14 +71,12 @@ The full write-up, with pseudocode, flowcharts, and the testing table, is in [`d
 
 ## What we'd change
 
-- Drive the buzzer through a transistor instead of straight from PC9.
 - Add a mute button and a volume control.
 - Use symbols or a language option instead of English-only text on the LCD.
-- Put the chip to sleep between button presses and wake it with interrupts.
 
 ## Who did what
 
 - **Adyson Wylie:** hardware and I/O (LEDs, buzzer, buttons).
-- **[YOUR NAME]:** game logic (random sequence, difficulty levels, checking the player's presses).
+- **Mandy Jones:** game logic (random sequence, difficulty levels, checking the player's presses).
 
 We agreed on function names before writing any code so we could work at the same time and put the pieces together at the end.
