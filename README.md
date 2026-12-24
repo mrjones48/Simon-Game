@@ -1,6 +1,6 @@
 # Simon Game on an STM32
 
-This last semester I worked with a partner, Adyson Wylie, to create a Simon game on an STM32 microcontroller. The game starts out with the LCD introducing the game and presenting instructions on how to play. The LEDs light up in a sequence, and then the user repeats it using the switch buttons below the LEDs. There are three levels: easy, medium, and hard. The higher the level, the faster the speed and the longer the sequence. To spice things up, we added a buzzer that syncs up with the LEDs, playing a short pitch when each one lights and an error noise when the user gets the sequence wrong.
+This last semester I worked with a partner, Adyson Wylie, to create a Simon game on an STM32 microcontroller. The game starts out with the LCD introducing the game and presenting instructions on how to play. The LEDs light up in a sequence, and then the user repeats it using the switch buttons below the LEDs. There are three levels: easy, medium, and hard. The higher the level, the faster the speed and the longer the sequence. For the sound, we added a buzzer that syncs up with the LEDs, playing a short pitch when each one lights and an error noise when the user gets the sequence wrong.
 
 Built for ECE 3130 (Microcontroller Engineering), Fall 2026.
 
