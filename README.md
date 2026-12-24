@@ -67,7 +67,7 @@ docs/       Final report and images
 firmware/   Keil + STM32CubeMX project (main.c is under STM32CubeMX/Target_1/STM32CubeMX/Src/)
 ```
 
-The full write-up, with pseudocode, flowcharts, and the testing table, is in [`docs/ECE3130_Simon_Game_Final_Report.docx`](docs/ECE3130_Simon_Game_Final_Report.docx).
+The full write-up, with pseudocode, flowcharts, and the testing table, is in [`docs/ECE3130_Simon_Game_Final_Report.pdf`](docs/ECE3130_Simon_Game_Final_Report.pdf).
 
 ## What we'd change
 
